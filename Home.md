@@ -1,6 +1,6 @@
 Welcome to the Redbird Robotics IARC Mission 7 wiki!
 
-# [Mission 7 Rules and Regulation](http://www.aerialroboticscompetition.org/mission7/downloads/mission7rules_013017.pdf) Quick Reference
+# [Mission 7 Rules](http://www.aerialroboticscompetition.org/mission7/downloads/mission7rules_013017.pdf) Quick Reference
 
 If above link is broken, it is archived in this repository [here](https://github.com/redbirdrobotics/iarc7/raw/2a8dfdd531a55bed72f08236fb72bcd6ec1c7ab2/archive/mission7rules_013017.pdf).
 
